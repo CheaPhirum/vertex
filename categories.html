@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Categories - VERTEX</title>
+  <meta name="description"
+    content="Explore Apple product categories at VERTEX: iPhone, MacBook, iPad, Apple Watch, AirPods, and Accessories." />
+  <link href="./dist/output.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+
+<body class="bg-white text-black">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200">
+    <nav class="container-x flex items-center justify-between h-16">
+      <a href="./index.html" class="text-xl font-bold tracking-tight uppercase text-gray-600">VERTEX</a>
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./products.html" class="nav-link">Products</a></li>
+        <li><a href="./categories.html" class="nav-link font-medium text-black">Categories</a></li>
+        <li><a href="./about.html" class="nav-link">About</a></li>
+        <li><a href="./contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hidden md:flex items-center gap-4">
+        <div
+          class="relative w-48 flex items-center gap-3 bg-gray-100 rounded-full border border-transparent focus-within:border-black focus-within:bg-white transition-colors">
+          <i class="fa-solid fa-magnifying-glass text-gray-400 text-sm ml-3.5 shrink-0"></i>
+          <input type="text" placeholder="Search"
+            class="w-full bg-transparent border-none outline-none text-sm py-2 pl-2 pr-4" />
+        </div>
+        <a href="#" class="relative p-2 hover:bg-gray-100 rounded-full transition-colors">
+          <i class="fa-solid fa-cart-shopping text-xl"></i>
+        </a>
+      </div>
+      <label for="mobile-toggle" class="md:hidden p-2 cursor-pointer">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </label>
+    </nav>
+    <input type="checkbox" id="mobile-toggle" class="hidden peer" />
+    <div class="md:hidden hidden peer-checked:block border-t border-gray-200 bg-white">
+      <div class="container-x py-4 space-y-3">
+        <a href="./index.html" class="block py-2 text-sm text-gray-700">Home</a>
+        <a href="./products.html" class="block py-2 text-sm text-gray-700">Products</a>
+        <a href="./categories.html" class="block py-2 text-sm font-medium text-black">Categories</a>
+        <a href="./about.html" class="block py-2 text-sm text-gray-700">About</a>
+        <a href="./contact.html" class="block py-2 text-sm text-gray-700">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header -->
+  <section class="relative w-full bg-gray-50 border-b border-gray-200 overflow-hidden">
+    <div class="absolute inset-0 w-full h-full">
+      <img src="./image/homeHero.png" alt="" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-white/70"></div>
+    </div>
+    <div class="container-x py-12 lg:py-16 text-center relative z-10" data-aos="fade-up">
+      <p class="text-sm text-gray-400 mb-2">Categories</p>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight">Shop by Category</h1>
+      <p class="mt-3 text-gray-500 max-w-xl mx-auto">Find exactly what you need across our Apple product range.</p>
+    </div>
+  </section>
+
+  <!-- categories -->
+  <section class="py-16 lg:py-24">
+    <div class="container-x">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- iPhone -->
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="0">
+          <div class="h-56 rounded-xl mb-6 overflow-hidden bg-gray-100">
+            <img src="./image/IPhone.png" alt="iPhone"
+              class="product-img group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="text-2xl font-semibold">iPhone</h3>
+          <p class="mt-2 text-gray-500 text-sm leading-relaxed">The most powerful iPhone lineup ever. From the Pro Max
+            to the everyday iPhone 15.</p>
+          <a href="./products.html"
+            class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-black hover:gap-3 transition-all">Explore
+            <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+
+        <!-- MacBook -->
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="100">
+          <div class="h-56 rounded-xl mb-6 overflow-hidden bg-gray-100">
+            <img src="./image/Macbook.png" alt="MacBook"
+              class="product-img group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="text-2xl font-semibold">MacBook</h3>
+          <p class="mt-2 text-gray-500 text-sm leading-relaxed">Supercharged by M-series chips. Pro performance for
+            work, creativity, and play.</p>
+          <a href="./products.html"
+            class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-black hover:gap-3 transition-all">Explore
+            <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+
+        <!-- iPad -->
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="200">
+          <div class="h-56 rounded-xl mb-6 overflow-hidden bg-gray-100">
+            <img src="./image/IPad.png" alt="iPad"
+              class="product-img group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="text-2xl font-semibold">iPad</h3>
+          <p class="mt-2 text-gray-500 text-sm leading-relaxed">Versatile, powerful, and thin. The ultimate tablet for
+            creativity and productivity.</p>
+          <a href="./products.html"
+            class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-black hover:gap-3 transition-all">Explore
+            <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+
+        <!-- Apple Watch -->
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="0">
+          <div class="h-56 rounded-xl mb-6 overflow-hidden bg-gray-100">
+            <img src="./image/AppleWatch.png" alt="Apple Watch"
+              class="product-img group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="text-2xl font-semibold">Apple Watch</h3>
+          <p class="mt-2 text-gray-500 text-sm leading-relaxed">Your health companion on your wrist. Track fitness, stay
+            connected, live better.</p>
+          <a href="./products.html"
+            class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-black hover:gap-3 transition-all">Explore
+            <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+
+        <!-- AirPods -->
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="100">
+          <div class="h-56 rounded-xl mb-6 overflow-hidden bg-gray-100">
+            <img src="./image/Airpods.png" alt="AirPods"
+              class="product-img group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="text-2xl font-semibold">AirPods</h3>
+          <p class="mt-2 text-gray-500 text-sm leading-relaxed">Immersive sound with active noise cancellation. The
+            ultimate wireless audio experience.</p>
+          <a href="./products.html"
+            class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-black hover:gap-3 transition-all">Explore
+            <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+
+        <!-- Accessories -->
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="200">
+          <div class="h-56 rounded-xl mb-6 overflow-hidden bg-gray-100">
+            <img src="./image/Accessories.png" alt="Accessories"
+              class="product-img group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="text-2xl font-semibold">Accessories</h3>
+          <p class="mt-2 text-gray-500 text-sm leading-relaxed">Chargers, cases, pencils, and more. Everything to get
+            the most from your devices.</p>
+          <a href="./products.html"
+            class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-black hover:gap-3 transition-all">Explore
+            <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Products -->
+  <section class="py-16 lg:py-24 bg-gray-50">
+    <div class="container-x">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <h2 class="section-title">Popular Products</h2>
+        <p class="mt-4 text-gray-500 max-w-xl mx-auto">Top picks across every category.</p>
+      </div>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="card p-5" data-aos="zoom-in" data-aos-delay="0">
+          <div class="h-48 rounded-xl mb-4 overflow-hidden bg-gray-100">
+            <img src="./image/17PM.png" alt="iPhone 17 Pro Max"
+              class="product-img hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="font-semibold text-base">iPhone 17 Pro Max</h3>
+          <p class="text-sm text-gray-500 mt-1">6.7" · 256GB</p>
+          <div class="mt-4 flex items-center justify-between"><span class="text-lg font-semibold">$1,199</span><button
+              class="btn-primary text-xs px-4 py-2">Buy</button></div>
+        </div>
+        <div class="card p-5" data-aos="zoom-in" data-aos-delay="100">
+          <div class="h-48 rounded-xl mb-4 overflow-hidden bg-gray-100">
+            <img src="./image/MacPro14.png" alt="MacBook Pro 14"
+              class="product-img hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="font-semibold text-base">MacBook Pro 14"</h3>
+          <p class="text-sm text-gray-500 mt-1">M3 Pro · 512GB</p>
+          <div class="mt-4 flex items-center justify-between"><span class="text-lg font-semibold">$1,999</span><button
+              class="btn-primary text-xs px-4 py-2">Buy</button></div>
+        </div>
+        <div class="card p-5" data-aos="zoom-in" data-aos-delay="200">
+          <div class="h-48 rounded-xl mb-4 overflow-hidden bg-gray-100">
+            <img src="./image/AirpodPro3.png" alt="AirPods Pro 2"
+              class="product-img hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="font-semibold text-base">AirPods Pro 3</h3>
+          <p class="text-sm text-gray-500 mt-1">USB-C · ANC</p>
+          <div class="mt-4 flex items-center justify-between"><span class="text-lg font-semibold">$249</span><button
+              class="btn-primary text-xs px-4 py-2">Buy</button></div>
+        </div>
+        <div class="card p-5" data-aos="zoom-in" data-aos-delay="300">
+          <div class="h-48 rounded-xl mb-4 overflow-hidden bg-gray-100">
+            <img src="./image/Ultra3.png" alt="Apple Watch Ultra 2"
+              class="product-img hover:scale-105 transition-transform duration-500" />
+          </div>
+          <h3 class="font-semibold text-base">Apple Watch Ultra 3</h3>
+          <p class="text-sm text-gray-500 mt-1">49mm · Titanium</p>
+          <div class="mt-4 flex items-center justify-between"><span class="text-lg font-semibold">$799</span><button
+              class="btn-primary text-xs px-4 py-2">Buy</button></div>
+        </div>
+      </div>
+      <div class="text-center mt-10" data-aos="fade-up">
+        <a href="./products.html" class="btn-secondary">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-50 border-t border-gray-200">
+    <div class="container-x py-16">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="col-span-2 md:col-span-1">
+          <a href="./index.html" class="text-xl font-bold tracking-tight uppercase">VERTEX</a>
+          <p class="mt-4 text-sm text-gray-500 max-w-xs">Premium Apple product reseller. Authentic products, expert
+            support, fast delivery.</p>
+          <div class="flex gap-3 mt-6">
+            <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-4">Shop</h4>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li><a href="./products.html" class="hover:text-black transition-colors">All Products</a></li>
+            <li><a href="./categories.html" class="hover:text-black transition-colors">Categories</a></li>
+            <li><a href="./products.html" class="hover:text-black transition-colors">New Arrivals</a></li>
+            <li><a href="./products.html" class="hover:text-black transition-colors">Deals</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-4">Company</h4>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li><a href="./about.html" class="hover:text-black transition-colors">About Us</a></li>
+            <li><a href="./contact.html" class="hover:text-black transition-colors">Contact</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Careers</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-4">Support</h4>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li><a href="#" class="hover:text-black transition-colors">Help Center</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Shipping</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Returns</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Warranty</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 pt-8 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-gray-400">© 2026 VERTEX. All rights reserved.</p>
+        <div class="flex gap-6 text-sm text-gray-500">
+          <a href="#" class="hover:text-black transition-colors">Privacy</a>
+          <a href="#" class="hover:text-black transition-colors">Terms</a>
+          <a href="#" class="hover:text-black transition-colors">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 700, easing: 'ease-out-cubic', once: true, offset: 80 });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - VERTEX</title>
+  <meta name="description"
+    content="Learn about VERTEX, a premium Apple product reseller. Our story, mission, vision, and team." />
+  <link href="./dist/output.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+
+<body class="bg-white text-black">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200">
+    <nav class="container-x flex items-center justify-between h-16">
+      <a href="./index.html" class="text-xl font-bold tracking-tight uppercase text-gray-600">VERTEX</a>
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./products.html" class="nav-link">Products</a></li>
+        <li><a href="./categories.html" class="nav-link">Categories</a></li>
+        <li><a href="./about.html" class="nav-link font-medium text-black">About</a></li>
+        <li><a href="./contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hidden md:flex items-center gap-4">
+        <div
+          class="relative w-48 flex items-center gap-3 bg-gray-100 rounded-full border border-transparent focus-within:border-black focus-within:bg-white transition-colors">
+          <i class="fa-solid fa-magnifying-glass text-gray-400 text-sm ml-3.5 shrink-0"></i>
+          <input type="text" placeholder="Search"
+            class="w-full bg-transparent border-none outline-none text-sm py-2 pl-2 pr-4" />
+        </div>
+        <a href="#" class="relative p-2 hover:bg-gray-100 rounded-full transition-colors">
+          <i class="fa-solid fa-cart-shopping text-xl"></i>
+        </a>
+      </div>
+      <label for="mobile-toggle" class="md:hidden p-2 cursor-pointer">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </label>
+    </nav>
+    <input type="checkbox" id="mobile-toggle" class="hidden peer" />
+    <div class="md:hidden hidden peer-checked:block border-t border-gray-200 bg-white">
+      <div class="container-x py-4 space-y-3">
+        <a href="./index.html" class="block py-2 text-sm text-gray-700">Home</a>
+        <a href="./products.html" class="block py-2 text-sm text-gray-700">Products</a>
+        <a href="./categories.html" class="block py-2 text-sm text-gray-700">Categories</a>
+        <a href="./about.html" class="block py-2 text-sm font-medium text-black">About</a>
+        <a href="./contact.html" class="block py-2 text-sm text-gray-700">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative w-full bg-gray-50 overflow-hidden">
+    <div class="absolute inset-0 w-full h-full">
+      <img src="./image/homeHero.png" alt="" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-white/70"></div>
+    </div>
+    <div class="container-x py-20 lg:py-32 text-center relative z-10">
+      <p class="text-sm font-medium text-gray-500 mb-4 tracking-wide uppercase" data-aos="fade-up">Our Story</p>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight max-w-3xl mx-auto leading-tight"
+        data-aos="fade-up" data-aos-delay="100">
+        We bring premium Apple products closer to you.
+      </h1>
+      <p class="mt-6 text-lg text-gray-500 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+        Since 2018, VERTEX has been dedicated to delivering authentic Apple products with an experience that matches
+        their quality.
+      </p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="py-20 lg:py-28">
+    <div class="container-x">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <h2 class="section-title">How it started</h2>
+          <p class="mt-6 text-gray-600 leading-relaxed">
+            VERTEX began with a simple idea: buying Apple products should be as premium as the products themselves.
+            Frustrated by inflated prices and unreliable sellers, our founders set out to build a reseller customers
+            could trust completely.
+          </p>
+          <p class="mt-4 text-gray-600 leading-relaxed">
+            Today, we serve thousands of customers across the country with a curated catalog, transparent pricing, and
+            support from people who genuinely love Apple technology. Every product we ship is authentic, warrantied, and
+            ready to go.
+          </p>
+          <div class="mt-8 flex gap-4">
+            <a href="./products.html" class="btn-primary">Browse Products</a>
+            <a href="./contact.html" class="btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+        <div class="h-80 rounded-2xl overflow-hidden bg-gray-100" data-aos="fade-left">
+          <img src="./image/about.png" alt="VERTEX Store" class="product-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission and Vision -->
+  <section class="py-20 lg:py-28 bg-gray-50">
+    <div class="container-x">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="card p-10 group" data-aos="fade-right">
+          <div class="icon-badge">
+            <i class="fa-solid fa-bullseye text-2xl"></i>
+          </div>
+          <h3 class="text-2xl font-semibold">Our Mission</h3>
+          <p class="mt-4 text-gray-600 leading-relaxed">
+            To make premium Apple products accessible, affordable, and backed by service that exceeds expectations —
+            every single time.
+          </p>
+        </div>
+        <div class="card p-10 group" data-aos="fade-left">
+          <div class="icon-badge">
+            <i class="fa-solid fa-eye text-2xl"></i>
+          </div>
+          <h3 class="text-2xl font-semibold">Our Vision</h3>
+          <p class="mt-4 text-gray-600 leading-relaxed">
+            To be the most trusted Apple reseller in the region — known for authenticity, expertise, and a
+            customer-first culture.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics -->
+  <section class="py-20 lg:py-28 bg-black text-white">
+    <div class="container-x">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+        <div data-aos="fade-up" data-aos-delay="0">
+          <p class="text-4xl lg:text-5xl font-semibold tracking-tight">50K+</p>
+          <p class="mt-2 text-sm text-gray-400">Happy Customers</p>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="100">
+          <p class="text-4xl lg:text-5xl font-semibold tracking-tight">200+</p>
+          <p class="mt-2 text-sm text-gray-400">Products in Stock</p>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="200">
+          <p class="text-4xl lg:text-5xl font-semibold tracking-tight">8</p>
+          <p class="mt-2 text-sm text-gray-400">Years of Service</p>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="300">
+          <p class="text-4xl lg:text-5xl font-semibold tracking-tight">4.9<i class="fa-solid fa-star text-2xl ml-1"></i>
+          </p>
+          <p class="mt-2 text-sm text-gray-400">Average Rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- why choose VERTEX? -->
+  <section class="py-20 lg:py-28 bg-gray-50">
+    <div class="container-x">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <h2 class="section-title">Why Choose VERTEX?</h2>
+        <p class="mt-4 text-gray-500 max-w-xl mx-auto">We're not just another reseller. Here's what sets us apart.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="0">
+          <div class="icon-badge-sm">
+            <i class="fa-solid fa-circle-check text-xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">100% Authentic</h3>
+          <p class="text-sm text-gray-500 mt-2">Every product is sourced directly and comes with full manufacturer
+            warranty.</p>
+        </div>
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon-badge-sm">
+            <i class="fa-solid fa-tags text-xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">Best Price Guarantee</h3>
+          <p class="text-sm text-gray-500 mt-2">Found it cheaper? We'll match the price. No questions asked.</p>
+        </div>
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon-badge-sm">
+            <i class="fa-solid fa-truck-fast text-xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">Free Fast Shipping</h3>
+          <p class="text-sm text-gray-500 mt-2">2-day delivery on all orders over $99, completely free.</p>
+        </div>
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="0">
+          <div class="icon-badge-sm">
+            <i class="fa-solid fa-rotate-left text-xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">30-Day Returns</h3>
+          <p class="text-sm text-gray-500 mt-2">Changed your mind? Return any product within 30 days, hassle-free.</p>
+        </div>
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon-badge-sm">
+            <i class="fa-solid fa-headset text-xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">Expert Support</h3>
+          <p class="text-sm text-gray-500 mt-2">Our specialists know Apple inside out and are available 7 days a week.
+          </p>
+        </div>
+        <div class="card p-8 group" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon-badge-sm">
+            <i class="fa-solid fa-shield-halved text-xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">Secure Checkout</h3>
+          <p class="text-sm text-gray-500 mt-2">Bank-grade encryption protects every transaction on our store.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-50 border-t border-gray-200">
+    <div class="container-x py-16">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="col-span-2 md:col-span-1">
+          <a href="./index.html" class="text-xl font-bold tracking-tight uppercase">VERTEX</a>
+          <p class="mt-4 text-sm text-gray-500 max-w-xs">Premium Apple product reseller. Authentic products, expert
+            support, fast delivery.</p>
+          <div class="flex gap-3 mt-6">
+            <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-4">Shop</h4>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li><a href="./products.html" class="hover:text-black transition-colors">All Products</a></li>
+            <li><a href="./categories.html" class="hover:text-black transition-colors">Categories</a></li>
+            <li><a href="./products.html" class="hover:text-black transition-colors">New Arrivals</a></li>
+            <li><a href="./products.html" class="hover:text-black transition-colors">Deals</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-4">Company</h4>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li><a href="./about.html" class="hover:text-black transition-colors">About Us</a></li>
+            <li><a href="./contact.html" class="hover:text-black transition-colors">Contact</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Careers</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-4">Support</h4>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li><a href="#" class="hover:text-black transition-colors">Help Center</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Shipping</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Returns</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Warranty</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 pt-8 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-gray-400">© 2026 VERTEX. All rights reserved.</p>
+        <div class="flex gap-6 text-sm text-gray-500">
+          <a href="#" class="hover:text-black transition-colors">Privacy</a>
+          <a href="#" class="hover:text-black transition-colors">Terms</a>
+          <a href="#" class="hover:text-black transition-colors">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 700, easing: 'ease-out-cubic', once: true, offset: 80 });
+  </script>
+</body>
+
+</html>

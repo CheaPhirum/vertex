@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - VERTEX</title>
+  <meta name="description" content="Get in touch with VERTEX. Contact information, form, and FAQs." />
+  <link href="./dist/output.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+
+<body class="bg-white text-black">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200">
+    <nav class="container-x flex items-center justify-between h-16">
+      <a href="./index.html" class="text-xl font-bold tracking-tight uppercase text-gray-600">VERTEX</a>
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./products.html" class="nav-link">Products</a></li>
+        <li><a href="./categories.html" class="nav-link">Categories</a></li>
+        <li><a href="./about.html" class="nav-link">About</a></li>
+        <li><a href="./contact.html" class="nav-link font-medium text-black">Contact</a></li>
+      </ul>
+      <div class="hidden md:flex items-center gap-4">
+        <div
+          class="relative w-48 flex items-center gap-3 bg-gray-100 rounded-full border border-transparent focus-within:border-black focus-within:bg-white transition-colors">
+          <i class="fa-solid fa-magnifying-glass text-gray-400 text-sm ml-3.5 shrink-0"></i>
+          <input type="text" placeholder="Search"
+            class="w-full bg-transparent border-none outline-none text-sm py-2 pl-2 pr-4" />
+        </div>
+        <a href="#" class="relative p-2 hover:bg-gray-100 rounded-full transition-colors">
+          <i class="fa-solid fa-cart-shopping text-xl"></i>
+        </a>
+      </div>
+      <label for="mobile-toggle" class="md:hidden p-2 cursor-pointer">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </label>
+    </nav>
+    <input type="checkbox" id="mobile-toggle" class="hidden peer" />
+    <div class="md:hidden hidden peer-checked:block border-t border-gray-200 bg-white">
+      <div class="container-x py-4 space-y-3">
+        <a href="./index.html" class="block py-2 text-sm text-gray-700">Home</a>
+        <a href="./products.html" class="block py-2 text-sm text-gray-700">Products</a>
+        <a href="./categories.html" class="block py-2 text-sm text-gray-700">Categories</a>
+        <a href="./about.html" class="block py-2 text-sm text-gray-700">About</a>
+        <a href="./contact.html" class="block py-2 text-sm font-medium text-black">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- header -->
+  <section class="bg-gray-50 border-b border-gray-200">
+    <div class="container-x py-12 lg:py-16 text-center" data-aos="fade-up">
+      <p class="text-sm text-gray-400 mb-2">Contact</p>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight">Get in Touch</h1>
+      <p class="mt-3 text-gray-500 max-w-xl mx-auto">We're here to help. Reach out and our team will get back to you
+        within 24 hours.</p>
+    </div>
+  </section>
+
+  <!-- contact info -->
+  <section class="py-16 lg:py-20">
+    <div class="container-x">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card p-8 text-center group" data-aos="fade-up" data-aos-delay="0">
+          <div class="icon-badge">
+            <i class="fa-solid fa-location-dot text-2xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">Visit Us</h3>
+          <p class="text-sm text-gray-500 mt-2">Russian Federation Blvd (110),<br />RUPP, Phnom Penh</p>
+        </div>
+        <div class="card p-8 text-center group" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon-badge">
+            <i class="fa-solid fa-phone text-2xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">Call Us</h3>
+          <p class="text-sm text-gray-500 mt-2">(+855) 12 345 6789<br />Mon–Fri, 7AM–7PM</p>
+        </div>
+        <div class="card p-8 text-center group" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon-badge">
+            <i class="fa-solid fa-envelope text-2xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">Email Us</h3>
+          <p class="text-sm text-gray-500 mt-2">vertex@gmail.com <br> support@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form and Map -->
+  <section class="py-16 lg:py-20 bg-gray-50">
+    <div class="container-x">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Form -->
+        <div class="card p-8 lg:p-10" data-aos="fade-right">
+          <h2 class="text-2xl font-semibold">Send us a message</h2>
+          <p class="mt-2 text-sm text-gray-500">Fill out the form below and we'll respond within 24 hours.</p>
+          <form class="mt-8 space-y-5">
+            <div>
+              <label class="block text-sm font-medium mb-2">Name</label>
+              <input type="text" placeholder="Your full name" class="input-field" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">Email</label>
+              <input type="email" placeholder="you@example.com" class="input-field" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">Subject</label>
+              <select class="input-field">
+                <option>General Inquiry</option>
+                <option>Order Support</option>
+                <option>Product Question</option>
+                <option>Returns & Warranty</option>
+                <option>Partnership</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">Message</label>
+              <textarea rows="5" placeholder="How can we help you?" class="input-field resize-none"></textarea>
+            </div>
+            <button type="button" class="btn-primary w-full">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Map -->
+        <div class="card overflow-hidden" data-aos="fade-left">
+          <div class="h-full min-h-100 rounded-xl overflow-hidden bg-gray-100">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.123!2d104.8915923!3d11.5703008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109519e2e536eab%3A0x6ce7bce35a00dc90!2sBuilding+T!5e0!3m2!1sen!2skh!4v1000000000000!5m2!1sen!2skh"
+              class="w-full h-full" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-when-upgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="py-20 lg:py-28">
+    <div class="container-x max-w-3xl">
+      <div class="text-center mb-12" data-aos="fade-up">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="mt-4 text-gray-500">Quick answers to common questions.</p>
+      </div>
+      <div class="space-y-4">
+        <!-- FAQ 1 -->
+        <details class="card p-6 group" data-aos="fade-up" data-aos-delay="0">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="font-semibold text-base">Are all products authentic and warrantied?</span>
+            <i class="fa-solid fa-plus ml-4 text-gray-400 group-open:rotate-45 transition-transform"></i>
+          </summary>
+          <p class="mt-4 text-gray-600 text-sm leading-relaxed">Yes. Every product we sell is 100% authentic, sourced
+            through authorized channels, and comes with the full manufacturer warranty. You can register your purchase
+            directly with Apple.</p>
+        </details>
+        <!-- FAQ 2 -->
+        <details class="card p-6 group" data-aos="fade-up" data-aos-delay="100">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="font-semibold text-base">How long does shipping take?</span>
+            <i class="fa-solid fa-plus ml-4 text-gray-400 group-open:rotate-45 transition-transform"></i>
+          </summary>
+          <p class="mt-4 text-gray-600 text-sm leading-relaxed">Orders over $99 ship free with 2-day delivery. Standard
+            shipping takes 3–5 business days. You'll receive a tracking number as soon as your order ships.</p>
+        </details>
+        <!-- FAQ 3 -->
+        <details class="card p-6 group" data-aos="fade-up" data-aos-delay="200">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="font-semibold text-base">What is your return policy?</span>
+            <i class="fa-solid fa-plus ml-4 text-gray-400 group-open:rotate-45 transition-transform"></i>
+          </summary>
+          <p class="mt-4 text-gray-600 text-sm leading-relaxed">We offer a 30-day return window on all products. Items
+            must be in original condition with all accessories and packaging. Refunds are processed within 3–5 business
+            days of receiving the return.</p>
+        </details>
+        <!-- FAQ 4 -->
+        <details class="card p-6 group" data-aos="fade-up" data-aos-delay="300">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="font-semibold text-base">Do you offer financing or installment plans?</span>
+            <i class="fa-solid fa-plus ml-4 text-gray-400 group-open:rotate-45 transition-transform"></i>
+          </summary>
+          <p class="mt-4 text-gray-600 text-sm leading-relaxed">Yes, we offer flexible installment plans on purchases
+            over $499 through our financing partners. Apply at checkout — you'll get an instant decision with no impact
+            to your credit score.</p>
+        </details>
+        <!-- FAQ 5 -->
+        <details class="card p-6 group" data-aos="fade-up" data-aos-delay="400">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="font-semibold text-base">Can I trade in my old device?</span>
+            <i class="fa-solid fa-plus ml-4 text-gray-400 group-open:rotate-45 transition-transform"></i>
+          </summary>
+          <p class="mt-4 text-gray-600 text-sm leading-relaxed">Absolutely. We accept trade-ins on most recent iPhone,
+            iPad, and MacBook models. Get an instant quote on our trade-in page, and apply the credit toward your new
+            purchase.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-50 border-t border-gray-200">
+    <div class="container-x py-16">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="col-span-2 md:col-span-1">
+          <a href="./index.html" class="text-xl font-bold tracking-tight uppercase">VERTEX</a>
+          <p class="mt-4 text-sm text-gray-500 max-w-xs">Premium Apple product reseller. Authentic products, expert
+            support, fast delivery.</p>
+          <div class="flex gap-3 mt-6">
+            <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-4">Shop</h4>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li><a href="./products.html" class="hover:text-black transition-colors">All Products</a></li>
+            <li><a href="./categories.html" class="hover:text-black transition-colors">Categories</a></li>
+            <li><a href="./products.html" class="hover:text-black transition-colors">New Arrivals</a></li>
+            <li><a href="./products.html" class="hover:text-black transition-colors">Deals</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-4">Company</h4>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li><a href="./about.html" class="hover:text-black transition-colors">About Us</a></li>
+            <li><a href="./contact.html" class="hover:text-black transition-colors">Contact</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Careers</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-4">Support</h4>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li><a href="#" class="hover:text-black transition-colors">Help Center</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Shipping</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Returns</a></li>
+            <li><a href="#" class="hover:text-black transition-colors">Warranty</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 pt-8 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-gray-400">© 2026 VERTEX. All rights reserved.</p>
+        <div class="flex gap-6 text-sm text-gray-500">
+          <a href="#" class="hover:text-black transition-colors">Privacy</a>
+          <a href="#" class="hover:text-black transition-colors">Terms</a>
+          <a href="#" class="hover:text-black transition-colors">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 700, easing: 'ease-out-cubic', once: true, offset: 80 });
+  </script>
+</body>
+
+</html>
